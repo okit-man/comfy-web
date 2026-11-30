@@ -27,12 +27,18 @@ body {
     justify-content: space-between;
     align-items: center;
     height: 7rem;
-}
 
+    position: relative;
+}
+.nav-logo {
+   position: absolute;
+   top: 20%;
+   left: 50%;
+    /* transform: translate(-50%, -50%); */
+}
 /* links */
 .links {
     display: flex;
-
 }
 .nav-links {
     display: flex;
@@ -56,7 +62,7 @@ body {
     transition: all 0.3s linear;
 }
 
-/* toggle button */
+/* hamburger button hidden on a big screen */
  .toggle-btn {
     background-color:  hsl(21, 62%, 45%);
     color: #fff;
@@ -73,25 +79,11 @@ body {
  .toggle-btn:hover {
     background-color:  hsl(21, 62%, 35%);
     color: #fff;
-    border-color: transparent;
-    width: 3.75rem;
-    height: 2.25rem;
-    font-size: 1.5rem;
-    border-radius: 2rem;
-    cursor: pointer;
- }
- .nav-logo {
-    /* margin-right: 10rem; */
- }
- img {
-   /* width: 100%; */
-   /* display: block; */
  }
 
 
  /* cart icon dev */
  .cart-container {
-    /* background-color:  hsl(21, 62%, 45%); */
     position: relative;
     margin: 0.75rem;
  }
@@ -178,6 +170,86 @@ body {
    color:  hsl(21, 62%, 45%); 
  }
 
+ .sidebar-overlay {
+   position:fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background-color: rgba(0, 0, 0, 0.5);
+
+   display: grid;
+   place-items: center;
+   z-index: 999;
+   inset: 0;
+   
+   transition: all 0.3s linear; 
+
+   /* this part of  the code ensure the sidebar is hidden by default in the big screen while it's visible on smaller screens */
+   visibility: hidden;
+   opacity: 0;
+   /* transform: scale(0); */
+
+ }
+ 
+ /* javascript add/remove show class */
+/*mobile sidebar is hidden by default on a big screen  */
+ .sidebar-overlay.show {
+   visibility: visible;
+   opacity: 1;
+   
+   /* transform: scale(0); */
+   /* z-index: 1; */
+   /* pointer-events: none; */
+ }
+
+ /* sidebar content */
+ .sidebar {
+   background-color: #f1f1f1;
+   width: 90vw;
+   height: 95vh;
+   max-width: 620px;
+   padding: 2rem 2.5rem;
+   border-radius: 0.5rem;
+   box-shadow: 0 2px 5px rgba(68, 22, 22, 0.8);
+
+   position: relative;
+   
+   /* transform: scale(0); */
+ }
+ .sidebar .show {
+   /* transform: scale(1); */
+ }
+
+ .close-btn {
+   position: absolute;
+   top: 2rem;
+   right: 1rem;
+   background-color: transparent;
+   border-color: transparent;
+   color: #102a10;
+   font-size: 1.5rem;
+   font-weight: bolder;
+   cursor: pointer;
+ }
+ .sidebar-links {
+   list-style-type: none;
+ }
+ .sidebar-link  {
+   text-decoration: none;
+   text-transform: capitalize;
+   font-size: 1.3rem;
+   color: hsl(210, 22%, 49%);
+}
+.fa-home,
+.fa-couch,
+.fa-book {
+   margin-right: 1rem;
+   margin-bottom: 1rem;
+   letter-spacing: 0.45rem;
+   color: ;
+ } 
+
 
 
 
@@ -186,7 +258,7 @@ body {
 @media screen and (max-width: 992px) {
    .nav-links .nav-link {
       font-size: 1.25rem;
-      color: black;
+      /* color: black; */
    }
    .hero h1 {
       font-size: 4.5rem;
@@ -203,12 +275,15 @@ body {
 
 
  @media screen and (max-width: 800px) {
-   .nav-links .nav-link {
-      /* font-size: 1.15rem; */
+   .nav-logo {
+      top: 13%;
+      left: 15%;
+
    }
    .nav-links {
        display: none;
    }
+   /* show hamburger */
    .toggle-btn {
        display: block;
    }
@@ -224,6 +299,7 @@ body {
    }    
 
    @media screen and (max-width: 370px) {
+     
       .hero h1 {
          font-size: 2.5rem;
          margin: 9rem 0 0.5rem;
