@@ -247,8 +247,125 @@ body {
    margin-right: 1rem;
    margin-bottom: 1rem;
    letter-spacing: 0.45rem;
-   color: ;
+   /* color: ; */
  } 
+ /* cart section */
+ .cart-sidebar-overlay {
+   position: fixed;
+   top: 0;
+   right: 0;
+   width: 100%;
+   height: 100%;
+   background-color: rgba(0, 0, 0, 0.5);
+
+   z-index: 999;
+   display: grid;
+   place-items: end;
+   transition: all 0.3s ease-in-out;
+
+   visibility: hidden;
+   opacity: 0;
+ }
+ .cart-sidebar-overlay.show {
+   visibility: visible;
+   opacity: 1;
+ }
+ .cart-sidebar {
+   position: relative;
+
+   background-color: #f1f1f1;
+   width: 70vw;
+   height: 100vh;
+   max-width: 450px;
+   padding: 1rem;
+   box-shadow: 0 2px 5px rgba(68, 22, 22, 0.2);
+   
+ }
+ .cart-close-btn {
+   color: #102a10;
+   position: absolute;
+   top: 1rem;
+   left: 1rem;
+   border: transparent;
+   font-size: 1.5rem;
+   border-color: transparent;
+   color: #102a10;
+   font-size: 1.5rem;
+   cursor: pointer;
+ }
+ .cart-img {
+   width: 40%;
+   /* height: 30px; */
+ }
+ header {
+   margin-top: 2rem;
+   margin-bottom: 3rem;
+   
+ }
+ header h3 {
+   color: black;
+   text-align: center;
+   text-transform: capitalize;
+   letter-spacing: 0.1rem;
+   font-family: 'Kaushan Script', cursive;
+   font-size: 1.4rem;
+   
+ }
+ .cart-item {
+   display: flex;
+   gap: 2rem;
+   line-height: 1.5rem;
+   /* background-color: red; */
+ }
+ .cart-info-item,
+ .cart-toggle-amount {
+   margin-top: 0.5rem;
+ }
+ .cart-info-item h4 {
+   /* color: red; */
+   text-transform: capitalize;
+   letter-spacing: 0.1rem;
+ }
+ .cart-info-item p {
+   /* color: red; */
+   font-size: 1rem;
+   font-family: 'Times New Roman', Times, serif;
+ }
+ .cart-item-remove {
+   border: transparent;
+   letter-spacing: 0.1rem;
+ }
+
+ .cart-item-increase-btn, .cart-item-decrease-btn {
+   /* color: red; */
+   border: transparent;
+   font-size: 1rem;
+   align-items: center;
+ }
+ .cart-item-number {
+   text-align: center;
+ }
+ footer {
+   text-align: center;
+   margin-top: 17rem;
+ }
+ footer h3 {
+   font-family: 'Kaushan Script', cursive;
+   text-transform: capitalize;
+   font-size: 1.1rem;
+   letter-spacing: 0.2rem;
+   margin-bottom: 1rem;
+ }
+ .cart-checkout {
+   background-color:  hsl(21, 62%, 45%);
+   color: #fff;
+   font-size: 0.85rem;
+   text-transform: uppercase;
+   padding: 0.3rem 5rem;
+   border: transparent;
+   border-radius: 0.1rem;
+ }
+
 
 
 
