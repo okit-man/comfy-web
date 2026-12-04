@@ -9,7 +9,7 @@
 </head>
 <body>
        <!-- nav bar -->
-    <nav class="nav-bar">
+    <nav class="nav-bar page">
         <div class="nav-center">
             <!-- links -->
             <div class="links">
@@ -24,7 +24,7 @@
             </div>
 
             <!-- logo -->
-             <img src="./image/logo-white.svg" class="nav-logo" alt="comfy logo">
+             <img src="./image/logo-black.svg" class="nav-logo" alt="comfy logo">
 
             <!-- cart icon -->
             <div class="cart-container">
@@ -36,13 +36,14 @@
 
         </div>
     </nav>
-     <section class="hero">
-        <div class="hero-container">
-             <h1>reset, relax, unwind</h1>
-             <h3>Embrace your choices - we do</h3>
-             <a href="" class="hero-btn">show now</a>
+    <!-- hero page -->
+    <section class="hero-page">
+        <div class="page-center">
+            <h3 class="page-title">home / about</h3>
         </div>
     </section>
+
+
 
      <!-- sidebar -->
      <div class="sidebar-overlay">
@@ -55,21 +56,21 @@
         <ul class="sidebar-links">
             <!-- sidebar links -->
           <li>
-              <a href="" class="sidebar-link">
+              <a href="./index.html" class="sidebar-link">
                   <i class="fas fa-home fa-fw"></i> 
                   home
               </a>
           </li>
   
            <li>
-              <a href="" class="sidebar-link">
+              <a href="./product.html" class="sidebar-link">
                    <i class="fas fa-couch fa-fw"></i>
                   product
               </a>
           </li>
   
            <li>
-              <a href="" class="sidebar-link">
+              <a href="./about.html" class="sidebar-link">
                    <i class="fas fa-book fa-fw"></i>
                   about
               </a>
@@ -77,5 +78,63 @@
         </ul>
       </aside>
      </div>
+
+        <!-- cart display -->
+      <div class="cart-sidebar-overlay">
+        <aside class="cart-sidebar">
+            <button class="cart-close-btn">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <header>
+                <h3 class="cart-text">shopping</h3>
+            </header>
+            <!-- cart items -->
+            <div class="cart-items">
+                <!-- single item -->
+                 <article class="cart-item">
+                    <img src="./image/armchair.jpg" alt="name" class="cart-img">
+
+                    <!-- item info -->
+                     <div class="cart-info-item">
+                       <h4 class="cart-name">armchair</h4>
+                       <p class="cart-price">$ 13.00</p>
+                       <button class="cart-item-remove">remove</button>
+                     </div>
+                     
+                     <!-- toggle amount -->
+                    <div class="cart-toggle-amount">
+                       <button class="cart-item-increase-btn">
+                            <i class="fa-solid fa-angle-up"></i>
+                       </button> 
+                       <p class="cart-item-number">1</p>
+                       <button class="cart-item-decrease-btn">
+                            <i class="fa-solid fa-angle-down"></i>
+                       </button> 
+                    </div>
+                 </article>
+                 <!-- end of single item -->
+            </div>
+            <!-- footer -->
+             <footer>
+                <h3 class="cart-text">total: $12.00</h3>
+                <button class="cart-checkout btn">checkout</button>
+             </footer>
+        </aside>
+      </div>
+      <!-- about page -->
+      <section class="about-page">
+        <div class="about-center-page">
+            <h2 class="about-title"><span>/</span> our history</h2>
+            <p class="about-text">The world’s biggest technology companies have issued an unprecedented joint call for organizations to adopt a more advanced form of encryption “as soon as possible,” following recent, undisclosed breakthroughs by artificial intelligence that could threaten the building blocks of cybersecurity.
+
+                In a rare, unified statement issued late Wednesday, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle said they “strongly support” guidance issued this week by the US government urging organizations to immediately begin adopting advanced encryption algorithms to protect their digital systems and information.
+
+                “Do not ignore this,” said Cloudflare CEO Matthew Prince in a separate social media post.
+
+                The statements from some of the biggest names in US tech came after the National Security Agency said Wednesday that frontier AI labs have engaged with the US government to “disclose recent discoveries that impact the security of some cryptographic systems currently in use.”</p>
+        </div>
+      </section>
+
+      <script type="module" src="./about.js"></script>
 </body>
 </html>

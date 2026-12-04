@@ -197,10 +197,6 @@ body {
  .sidebar-overlay.show {
    visibility: visible;
    opacity: 1;
-   
-   /* transform: scale(0); */
-   /* z-index: 1; */
-   /* pointer-events: none; */
  }
 
  /* sidebar content */
@@ -365,8 +361,70 @@ body {
    border: transparent;
    border-radius: 0.1rem;
  }
+ /* about page */
+ .hero-page {
+   background-color: #f1f5f8;
+ }
+ .page .nav-links .nav-link {
+  color: #102a42;
+ }
+ .page .nav-link:hover {
+  color: hsl(21, 62%, 35%);
+  transition: all 0.3s linear;
 
-
+ }
+ .page-center {
+   width: 90vw;
+   max-width: 1170px;
+   margin: 0 auto;
+   padding: 3rem 0;
+  }
+  .page-title {
+   text-transform: capitalize;
+   letter-spacing: 0.1rem;
+   font-size: 1.5rem;
+   color: #102a42;
+   font-family: 'Kaushan Script', cursive;
+  }
+  .page .toggle-cart {
+   color: #102a42;
+  }
+  /* about page */
+  .about-page {
+    /* background-color: #f1f5f8; */
+    /* margin-top: 5rem; */
+  }
+  .about-center-page {
+    width: 90vw;
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 5rem 0;
+  }
+  .about-title {
+    text-transform: capitalize;
+    letter-spacing: 0.1rem;
+    font-size: 3rem;
+     font-weight: 500;
+    color: #102a42;
+    text-align: center;
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 1.5rem;
+  }
+  .about-title span {
+    color: hsl(21, 62%, 45%);
+    font-size: 2.5rem;
+  }
+  .about-text {
+    max-width: 50rem;
+    text-align: justify;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.1rem;
+    line-height: 1.8rem;
+    color: #102a42;
+    padding: 0 5rem;
+    margin: 0 auto;
+  }
 
 
 
@@ -413,17 +471,48 @@ body {
       font-size: 1rem;
       letter-spacing: 0.2rem;
    }
-   }    
+   .page-title {
+    font-size: 1.2rem;
+   }
+   .about-title {
+    font-size: 2.5rem;
+   }
+   .about-title span {
+    font-size: 2rem;
+   }
+   .about-text {
+    font-size: 0.89rem;
+    letter-spacing: 0.05rem;
+   }
+  }    
+  
+  @media screen and (max-width: 370px) {
+     .nav-logo {
+      top: 13%;
+      left: 20%;
 
-   @media screen and (max-width: 370px) {
-     
-      .hero h1 {
-         font-size: 2.5rem;
-         margin: 9rem 0 0.5rem;
-         letter-spacing: 0.1rem;
-      }
-      .hero h3 {
-         font-size: 0.8rem;
-         letter-spacing: 0.2rem;
-      }
+   }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin: 9rem 0 0.5rem;
+      letter-spacing: 0.1rem;
+    }
+    .hero h3 {
+      font-size: 0.8rem;
+      letter-spacing: 0.2rem;
+    }
+    .about-title {
+      font-size: 2rem;
+    }
+    .about-title span {
+    font-size: 1.5rem;
+   }
+    .about-text {
+    font-size: 0.8rem;
+    letter-spacing: 0.03rem;
+    max-width: 40rem;
+    padding: 0 1rem;
+    line-height: 1.5rem;
+   }
+
    }

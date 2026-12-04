@@ -36,6 +36,7 @@
 
         </div>
     </nav>
+    <!-- hero section -->
     <section class="hero">
         <div class="hero-container">
              <h1>reset, relax, unwind</h1>
@@ -54,21 +55,21 @@
         <ul class="sidebar-links">
             <!-- sidebar links -->
           <li>
-              <a href="" class="sidebar-link">
+              <a href="./index.html" class="sidebar-link">
                   <i class="fas fa-home fa-fw"></i> 
                   home
               </a>
           </li>
   
            <li>
-              <a href="" class="sidebar-link">
+              <a href="./product.html" class="sidebar-link">
                    <i class="fas fa-couch fa-fw"></i>
                   product
               </a>
           </li>
   
            <li>
-              <a href="" class="sidebar-link">
+              <a href="./about.html" class="sidebar-link">
                    <i class="fas fa-book fa-fw"></i>
                   about
               </a>
@@ -76,5 +77,50 @@
         </ul>
       </aside>
      </div>
+        <!-- cart display -->
+      <div class="cart-sidebar-overlay">
+        <aside class="cart-sidebar">
+            <button class="cart-close-btn">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <header>
+                <h3 class="cart-text">shopping</h3>
+            </header>
+            <!-- cart items -->
+            <div class="cart-items">
+                <!-- single item -->
+                 <article class="cart-item">
+                    <img src="./image/armchair.jpg" alt="name" class="cart-img">
+
+                    <!-- item info -->
+                     <div class="cart-info-item">
+                       <h4 class="cart-name">armchair</h4>
+                       <p class="cart-price">$ 13.00</p>
+                       <button class="cart-item-remove">remove</button>
+                     </div>
+                     
+                     <!-- toggle amount -->
+                    <div class="cart-toggle-amount">
+                       <button class="cart-item-increase-btn">
+                            <i class="fa-solid fa-angle-up"></i>
+                       </button> 
+                       <p class="cart-item-number">1</p>
+                       <button class="cart-item-decrease-btn">
+                            <i class="fa-solid fa-angle-down"></i>
+                       </button> 
+                    </div>
+                 </article>
+                 <!-- end of single item -->
+            </div>
+            <!-- footer -->
+             <footer>
+                <h3 class="cart-text">total: $12.00</h3>
+                <button class="cart-checkout btn">checkout</button>
+             </footer>
+        </aside>
+      </div>
+     
+      <h2>welcome to our store</h2>
+      <script type="module" src="./product.js"></script>
 </body>
 </html>
