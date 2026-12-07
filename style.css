@@ -557,7 +557,7 @@ body {
    }
    .product-featured-img {
     height: 22rem;
-    width: 600px;
+    /* width: 600px; */
    }
    
   }    
@@ -604,6 +604,6 @@ body {
    }
     .product-featured-img {
     height: 13rem;
-    width: 350px;
+    /* width: 350px; */
    }
   }
