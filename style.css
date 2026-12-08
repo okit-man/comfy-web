@@ -341,11 +341,11 @@ body {
  .cart-item-number {
    text-align: center;
  }
- footer {
+ .cart-footer {
    text-align: center;
    margin-top: 17rem;
  }
- footer h3 {
+ .cart-footer h3 {
    font-family: 'Kaushan Script', cursive;
    text-transform: capitalize;
    font-size: 1.1rem;
@@ -409,6 +409,7 @@ body {
   font-weight: 500;
   color: #102a42;
   margin-bottom: 2rem;
+
     /* text-align: center; */
      /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
 }
@@ -483,12 +484,23 @@ body {
   border-radius: 0.3rem;
   /* display: inline-block; */
   /* width: 20%; */
-  margin: 3rem auto;
+  margin: 1rem auto;
 }
 .featured-btn:hover {
   background-color: hsl(21, 62%, 35%);
   color: #fff;
 }
+.featured-name {
+  text-transform: capitalize;
+  font-size: 0.85rem;
+  letter-spacing: 0.1rem;
+  color: grey;
+  margin-top: 1rem;
+}
+.price-name {
+  font-size: 1rem;
+  font-weight: 700;
+} 
 
 
 
@@ -604,7 +616,7 @@ body {
     grid-template-columns: repeat(1, 1fr)
    }
    .product-featured-img {
-    height: 22rem;
+    /* height: 22rem; */
     /* width: 600px; */
    }
    
