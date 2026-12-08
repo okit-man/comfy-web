@@ -395,6 +395,7 @@ body {
   display: flex;
   flex-direction: column;
   text-align: center;
+  margin-bottom: 2rem;
   /* background-color: red; */
 }
 .title{
@@ -590,6 +591,22 @@ body {
       font-size: 1rem;
       letter-spacing: 0.2rem;
    }
+   .sidebar-overlay {
+
+      visibility: visible;
+      transform: scale(1);
+      opacity: 1;  
+      display:none;
+   }
+    .sidebar-overlay.show {
+        visibility: visible;
+        opacity: 1;
+        transform: scale(1);
+
+        pointer-events: auto;
+
+        display: block;
+    }
    .page-title {
     font-size: 1.2rem;
    }
@@ -616,7 +633,7 @@ body {
     grid-template-columns: repeat(1, 1fr)
    }
    .product-featured-img {
-    /* height: 22rem; */
+    height: 22rem;
     /* width: 600px; */
    }
    
