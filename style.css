@@ -217,7 +217,7 @@ body {
    /* transform: scale(1); */
  }
 
- /* sidebar close btn */
+ /* sidebar close */
  .close-btn {
    position: absolute;
    top: 2rem;
@@ -634,7 +634,7 @@ body {
     grid-template-columns: repeat(1, 1fr)
    }
    .product-featured-img {
-    height: 22rem;
+    /* height: 22rem; */
     /* width: 600px; */
    }
    
@@ -646,29 +646,29 @@ body {
       left: 20%;
 
    }
-    .hero h1 {
+  .hero h1 {
       font-size: 2.5rem;
       margin: 9rem 0 0.5rem;
       letter-spacing: 0.1rem;
     }
-    .hero h3 {
+  .hero h3 {
       font-size: 0.8rem;
       letter-spacing: 0.2rem;
     }
-    .about-title {
+  .about-title {
       font-size: 2rem;
     }
-    .about-title span {
+  .about-title span {
     font-size: 1.5rem;
    }
-    .about-text {
+  .about-text {
     font-size: 0.8rem;
     letter-spacing: 0.03rem;
     max-width: 40rem;
     padding: 0 1rem;
     line-height: 1.5rem;
    }
-    .featured-title {
+  .featured-title {
     letter-spacing: 0.02rem;
     font-size: 1.3rem;
   }
@@ -676,11 +676,11 @@ body {
   color: hsl(21, 62%, 45%);
   font-size: 1.3rem;
   }
-    .featured-products {
+  .featured-products {
     /* background-color: blue; */
     grid-template-columns: repeat(1, 1fr)
    }
-    .product-featured-img {
+  .product-featured-img {
     height: 13rem;
     /* width: 350px; */
    }
