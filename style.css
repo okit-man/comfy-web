@@ -592,13 +592,12 @@ body {
       font-size: 1rem;
       letter-spacing: 0.2rem;
    }
-   .sidebar-overlay {
-
+   /* .sidebar-overlay {
       visibility: visible;
       transform: scale(1);
       opacity: 1;  
       display:none;
-   }
+   } */
     .sidebar-overlay.show {
         visibility: visible;
         opacity: 1;
@@ -654,6 +653,21 @@ body {
   .hero h3 {
       font-size: 0.8rem;
       letter-spacing: 0.2rem;
+    }
+    /* .sidebar-overlay {
+      visibility: visible;
+      transform: scale(1);
+      opacity: 1;  
+      display:none;
+   } */
+    .sidebar-overlay.show {
+        visibility: visible;
+        opacity: 1;
+        /* transform: scale(1); */
+
+        /* pointer-events: auto; */
+
+        /* display: block; */
     }
   .about-title {
       font-size: 2rem;
