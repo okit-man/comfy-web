@@ -1,4 +1,5 @@
 
+console.log("Toggle sidebar module loaded");
 import getElement from "./getElement.js";
 
 const toggleBtn = getElement(".toggle-btn");
