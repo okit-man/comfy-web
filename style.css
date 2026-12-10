@@ -570,7 +570,23 @@ body {
 }
 
 
+@media screen and (max-width: 800px) {
+   /* .sidebar-overlay {
+      visibility: visible;
+      transform: scale(1);
+      opacity: 1;  
+      display:none;
+   } */
+    .sidebar-overlay.show {
+        /* visibility: visible; */
+        /* opacity: 1; */
+        /* transform: scale(1); */
 
+        /* pointer-events: auto; */
+
+        /* display: block; */
+    }
+}
 
  @media screen and (max-width: 800px) {
    .nav-logo {
@@ -601,11 +617,11 @@ body {
       display:none;
    } */
     .sidebar-overlay.show {
-        visibility: visible;
-        opacity: 1;
+        /* visibility: visible; */
+        /* opacity: 1; */
         /* transform: scale(1); */
 
-        pointer-events: auto;
+        /* pointer-events: auto; */
 
         /* display: block; */
     }
